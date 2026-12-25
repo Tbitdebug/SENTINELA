@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENTINELA - Segurança Urbana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+
+        <header>
+            <h1>SENTINELA</h1>
+            <p>Segurança e inteligência urbana</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Sua segurança é o mais importante</h2>
+                <p>
+                    Encontre caminhos, compartilhe sua localização e ajude a melhorar a cidade.
+                </p>
+            </section>
+
+            <section>
+                <h2>Proteção Ativa</h2>
+                <p>Conte com recursos de segurança durante seu trajeto.</p>
+                <button>SOS</button>
+            </section>
+
+            <section id="mapa">
+                <h2>Mapa de Segurança</h2>
+                <p>Vizualize o mapa e acompanhe sua localização</p>
+
+                <div id="map"></div>
+            </section>
+
+            <p>Ajuda a melhorar a segurança da cidade.</p>
+            
+            <form id="formulario-ocorrencia">
+               
+                <label for="tipo">Tipo de Ocorrência:</label>
+
+                <select id="tipo" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="Iluminação Pública">Iluminação Pública</option>
+                    <option value="Infraestrutura Urbana">Infraestrutura Urbana</option>
+                    <option value="Atenção Prioritária">Atenção Prioritária</option>
+                </select>
+
+                <label for="descricao">Descrever o problema:</label>
+
+                <textarea id="descricao" placeholder="Conte o que aconteceu..." required></textarea>
+
+                <button type="submit">Enviar ocorrência</button>
+
+            </form>
+        </main>
+
+        <footer>
+            <p>SENTINELA - Tecnologia a serviço da segurança pública.</p>
+        </footer>
+
+        <nav class="menu-inferior">
+            <a href="#" class="item-menu">
+                <span>⌂</span>
+                <small>Início</small>
+            </a>
+
+            <a href="#" class="item-menu">
+                <span>📍</span>
+                <small>Mapa</small>
+            </a>
+
+            <a href="#" class="item-menu">
+                <span>📋</span>
+                <small>Denúncias</small>
+            </a>
+
+            <a href="#" class="item-menu">
+                <span>🛡️</span>
+                <small>Proteção</small>
+            </a>
+
+            <a href="#" class="item-menu">
+                <span>👤</span>
+                <small>Perfil</small>
+            </a>
+        </nav>
+
+</body>
+</html>
